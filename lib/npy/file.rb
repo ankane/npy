@@ -20,7 +20,7 @@ module Npy
     end
 
     def to_h
-      keys.map { |k| [k, self[k]] }.to_h
+      keys.to_h { |k| [k, self[k]] }
     end
   end
 end
